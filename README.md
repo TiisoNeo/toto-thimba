@@ -1,2 +1,2 @@
 # toto-thimba
-website fot toto thimba
+website for toto thimba

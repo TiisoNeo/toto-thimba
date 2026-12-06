@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="Stories, tournament updates and reflections from professional golfer Toto Thimba Jnr." name="description"/>
+<title>Stories &amp; Journal | Toto Thimba Jnr</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&amp;family=Libre+Caslon+Display&amp;display=swap" rel="stylesheet"/>
+<style>
+    :root{--green:#16392F;--deep:#0E2820;--cream:#F6F1E1;--white:#FCFAF3;--soft:rgba(246,241,225,.72);--gold:#D6BE82;--serif:"Libre Caslon Display",Georgia,serif;--sans:Figtree,system-ui,sans-serif}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+    body{margin:0;background:var(--white);color:var(--green);font:16px/1.7 var(--sans);overflow-x:hidden}
+    img{display:block;max-width:100%;height:auto}
+    a{color:inherit;text-decoration:none}a:hover{text-decoration:none}
+    :focus-visible{outline:3px solid currentColor;outline-offset:4px}
+    .nav{position:sticky;top:0;z-index:1000;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px 24px;padding:18px 7vw;background:var(--deep);color:var(--cream)}
+    .brand{font-family:var(--serif);font-size:1.5rem;text-align:center;white-space:nowrap;color:#D6BE82;transition:opacity .25s,letter-spacing .35s}.brand:hover{opacity:.82;letter-spacing:.025em;text-decoration:none}
+    .nav-links{display:flex;flex-wrap:wrap;gap:8px clamp(16px,3vw,36px);font-size:.9rem}.nav-right{justify-content:flex-end}.nav-links a{position:relative;opacity:.86;transition:opacity .25s,color .25s}.nav-links a:hover{opacity:1;color:#D6BE82;text-decoration:none}.nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:-5px;height:1px;background:#D6BE82;transition:right .3s ease}.nav-links a:hover::after,.nav-links a[aria-current="page"]::after{right:0}.nav-links a[aria-current="page"]{opacity:1;color:#D6BE82}
+    .hero{padding:clamp(56px,10vw,150px) max(6vw,env(safe-area-inset-left)) clamp(48px,7vw,90px);background:var(--deep);color:var(--cream)}
+    .eyebrow{font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+    h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08}
+    h1{max-width:900px;margin:14px 0 20px;font-size:clamp(2.6rem,8vw,7.5rem);overflow-wrap:break-word}
+    .intro{max-width:620px;color:var(--soft);font-size:clamp(1rem,2.2vw,1.08rem)}
+    .hero-rule{width:76px;height:1px;margin-top:clamp(28px,4vw,42px);background:var(--gold)}
+    .journal{max-width:1400px;margin:0 auto;padding:clamp(48px,7vw,80px) max(6vw,env(safe-area-inset-left)) clamp(64px,9vw,110px)}
+    .journal-top{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:clamp(24px,3vw,34px)}
+    .journal-top h2{margin:0;font-size:clamp(2.1rem,5vw,4rem)}.journal-top p{max-width:360px;margin:0;color:#60746b}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.5vw,28px)}
+    .post{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#F4F0E5;border:1px solid rgba(22,57,47,.1);transition:transform .35s,box-shadow .35s}
+    .post-image{position:relative;overflow:hidden;aspect-ratio:3/2;background:var(--green)}
+    .post-image a{display:block;width:100%;height:100%}
+    .post-image img{width:100%;height:100%;object-fit:cover;object-position:center 22%;transition:transform .7s}
+    .post-copy{flex:1;padding:clamp(20px,3vw,30px) clamp(20px,3vw,30px) 8px}
+    .meta{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#6D7B70}
+    .post h3{margin:12px 0;font-size:clamp(1.6rem,3vw,2.6rem);overflow-wrap:break-word}
+    .post p{margin:0;color:#53685e}
+    .read{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:14px;font-weight:700;font-size:.9rem;touch-action:manipulation}
+    .read span{color:#92733C;transition:transform .25s}
+    .photo-credit{display:block;padding:8px clamp(20px,3vw,30px) 18px;font-size:.7rem;line-height:1.35;letter-spacing:.02em;color:#6D7B70}
+    .photo-credit a{text-decoration:underline;text-underline-offset:3px}
+    .note{margin-top:clamp(36px,5vw,54px);padding:clamp(20px,3vw,28px) clamp(20px,3vw,32px);border-left:2px solid var(--gold);background:#F4F0E5;color:#52675d}.note strong{color:var(--green)}
+    footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:28px max(6vw,env(safe-area-inset-left));background:var(--deep);color:var(--cream)}footer p{margin:0;color:var(--soft);font-size:.88rem}
+    [data-reveal]{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}[data-reveal].visible{opacity:1;transform:none}
+    @media(hover:hover){.post:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(14,40,32,.1)}.post:hover .post-image img{transform:scale(1.045)}.post:hover .read span{transform:translateX(5px)}}
+    @media(max-width:900px){.journal-top{display:block}.journal-top p{margin-top:12px;max-width:none}}
+    @media(max-width:700px){.grid{grid-template-columns:1fr}.post-image{aspect-ratio:16/10}.hero{padding-top:56px}}
+    @media(max-width:380px){body{font-size:15px}.hero-rule{margin-top:24px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}[data-reveal]{opacity:1;transform:none}}
+  </style>
+<style>
+/* Header links: always clickable and easy to tap on every device */
+.nav{z-index:1000}
+.nav a{position:relative;z-index:1;pointer-events:auto;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.nav-links a::after{pointer-events:none}
+@media(max-width:760px){.nav-links a{padding:8px 6px}.brand{padding:4px 8px}}
+/* Mentor dropdown */
+    .dropdown{position:relative}.dropdown>button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;opacity:.86;display:inline-flex;align-items:center;gap:6px;position:relative;transition:opacity .25s,color .25s}
+    .dropdown>button::before{content:"";order:2;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .25s}
+    .dropdown>button::after{content:"";position:absolute;left:0;right:100%;bottom:-5px;height:1px;background:#D6BE82;transition:right .3s ease}
+    .dropdown:hover>button,.dropdown.open>button,.dropdown:focus-within>button{opacity:1;color:#D6BE82}.dropdown:hover>button::after,.dropdown.open>button::after{right:0}
+    .dropdown.open>button::before,.dropdown:hover>button::before{transform:translateY(1px) rotate(225deg)}
+    .menu{position:absolute;top:100%;left:-14px;min-width:190px;padding:14px 6px 6px;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .25s,transform .25s,visibility .25s;z-index:1100}
+    .menu-inner{background:var(--deep);border:1px solid rgba(246,241,225,.24);box-shadow:0 18px 40px rgba(0,0,0,.35);padding:6px}
+    .dropdown:hover .menu,.dropdown.open .menu{opacity:1;visibility:visible;transform:none}
+    .menu a{display:block;padding:10px 14px;opacity:.9;white-space:nowrap}.menu a::after{display:none}.menu a:hover{background:rgba(246,241,225,.08);color:#D6BE82}
+    @media(max-width:760px){.menu{left:50%;transform:translate(-50%,6px)}.dropdown:hover .menu,.dropdown.open .menu{transform:translate(-50%,0)}}
+
+    </style>
+</head>
+<body>
+<nav aria-label="Main navigation" class="nav">
+<div class="nav-links nav-left">
+<a href="index.html#about">About</a>
+<a href="index.html#highlights">Highlights</a>
+<a href="index.html#partners">Partners</a>
+<div class="dropdown" id="mentorDrop"><button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="mentorMenu">Mentors</button><div class="menu" id="mentorMenu"><div class="menu-inner"><a href="gary-player.html">Gary Player</a><a href="ernie-els.html">Ernie Els</a></div></div></div>
+</div>
+<a class="brand" href="index.html">Toto Thimba Jnr</a>
+<div class="nav-links nav-right">
+<a aria-current="page" href="blog.html">Blog</a>
+<a href="index.html#media">Media</a>
+<a href="index.html#connect">Connect</a>
+</div>
+</nav>
+<header class="hero">
+<p class="eyebrow">The journal</p>
+<h1>Stories from the journey.</h1>
+<p class="intro">A closer look at the moments, milestones and experiences that shape life in professional golf — on the course and beyond it.</p>
+<div class="hero-rule"></div>
+</header>
+<main class="journal">
+<div class="journal-top">
+<div><p class="eyebrow">Latest stories</p><h2>Notes from the fairway.</h2></div>
+<p>Tournament memories, career milestones and the people and places that make the journey meaningful.</p>
+</div>
+<div class="grid">
+<article class="post" data-reveal="">
+<div class="post-image"><a aria-label="Open Business Daily Africa photo source" href="https://www.businessdailyafrica.com/bd/lifestyle/society/why-karen-masters-was-big-win-for-africa-golfers-2256294" rel="noopener noreferrer" target="_blank"><img alt="Toto Thimba Jnr celebrating his 2019 KCB Karen Masters victory" decoding="async" loading="eager" fetchpriority="high" referrerpolicy="no-referrer" sizes="(max-width:700px) 100vw, 50vw" src="https://www.businessdailyafrica.com/resource/image/2256296/landscape_ratio3x2/1620/1080/5a53823dd9b74d5a1f072c2cf25ac1e6/ji/toto.jpg"/></a></div>
+<div class="post-copy">
+<span class="meta">Career milestone · 2019</span>
+<h3>A breakthrough in Kenya</h3>
+<p>The KCB Karen Masters marked Toto's maiden Sunshine Tour title. A final-round 65 secured a three-shot victory at 26 under par.</p>
+<a class="read" href="https://www.supersport.com/golf/sa-golf/news/190630_Thimba_dons_Blue_Jacket_in_Nairobi" rel="noopener noreferrer" target="_blank">Read the coverage <span>↗</span></a>
+</div>
+<small class="photo-credit"><a href="https://www.businessdailyafrica.com/bd/lifestyle/society/why-karen-masters-was-big-win-for-africa-golfers-2256294" rel="noopener noreferrer" target="_blank">Photo: Business Daily Africa</a></small></article>
+<article class="post" data-reveal="">
+<div class="post-image"><a aria-label="Open Rekord / The Citizen photo source" href="https://www.citizen.co.za/rekord/sports-news/local-sports/2024/01/16/local-golfer-claims-emphatic-victory-at-dainfern/" rel="noopener noreferrer" target="_blank"><img alt="Toto Thimba Jnr pictured with his Dainfern golf tournament trophy" decoding="async" loading="lazy" referrerpolicy="no-referrer" sizes="(max-width:700px) 100vw, 50vw" src="https://images.caxton.co.za/wp-content/uploads/sites/85/2024/01/Toto-Thimba-Jnr-780x470.jpg"/></a></div>
+<div class="post-copy">
+<span class="meta">Career milestone · Big Easy Tour</span>
+<h3>Finding his way back to the winner's circle</h3>
+<p>At Dainfern Golf Estate, Toto led from start to finish to win the Altron Big Easy Tour event by two shots.</p>
+<a class="read" href="https://www.citizen.co.za/fourways-review/?p=414490" rel="noopener noreferrer" target="_blank">Read the coverage <span>↗</span></a>
+</div>
+<small class="photo-credit"><a href="https://www.citizen.co.za/rekord/sports-news/local-sports/2024/01/16/local-golfer-claims-emphatic-victory-at-dainfern/" rel="noopener noreferrer" target="_blank">Photo: Rekord / The Citizen</a></small></article>
+<article class="post" data-reveal="">
+<div class="post-image"><a aria-label="Open Sunshine Tour photo source" href="https://updated.sunshinetour.com/thimba-jnr-ready-to-mine-new-opportunities-in-sishen-classic/" rel="noopener noreferrer" target="_blank"><img alt="Professional golfer Toto Thimba Jnr at the Kalahari Country Club" decoding="async" loading="lazy" referrerpolicy="no-referrer" sizes="(max-width:700px) 100vw, 50vw" src="https://ocs-sport.ams3.cdn.digitaloceanspaces.com/sst/2022/05/Toto-Thimba-Jnr.-scaled.jpg"/></a></div>
+<div class="post-copy">
+<span class="meta">Profile · The journey</span>
+<h3>Where the journey began</h3>
+<p>From learning the game as a young boy alongside his father to turning professional in 2007, explore the early chapters of Toto's golf journey.</p>
+<a class="read" href="index.html#about">Explore Toto's story <span>↗</span></a>
+</div>
+<small class="photo-credit"><a href="https://updated.sunshinetour.com/thimba-jnr-ready-to-mine-new-opportunities-in-sishen-classic/" rel="noopener noreferrer" target="_blank">Photo: Sunshine Tour</a></small></article>
+<article class="post" data-reveal="">
+<div class="post-image"><a aria-label="Open SA Tour Golf photo source" href="https://www.satourgolf.co.za/thimba-goes-low-for-1st-round-big-easy-lead-at-wanderers/" rel="noopener noreferrer" target="_blank"><img alt="Toto Thimba Jnr competing on the Big Easy Tour in 2026" decoding="async" loading="lazy" referrerpolicy="no-referrer" sizes="(max-width:700px) 100vw, 50vw" src="https://www.satourgolf.co.za/wp-content/uploads/2026/06/Toto-Thimba_rd1.jpg"/></a></div>
+<div class="post-copy">
+<span class="meta">Purpose · Community</span>
+<h3>A bigger purpose beyond the scorecard</h3>
+<p>Making golf more inclusive and inspiring young players across South Africa is part of the mission behind the game.</p>
+<a class="read" href="index.html#connect">Follow the journey <span>↗</span></a>
+</div>
+<small class="photo-credit"><a href="https://www.satourgolf.co.za/thimba-goes-low-for-1st-round-big-easy-lead-at-wanderers/" rel="noopener noreferrer" target="_blank">Photo: SA Tour Golf</a></small></article>
+</div>
+<div class="note" data-reveal=""><strong>Have a story in mind?</strong> For interviews, media enquiries or story suggestions, please get in touch through the contact details on the main website.</div>
+</main>
+<footer>
+<a class="brand" href="index.html">Toto Thimba Jnr</a>
+<p>© 2026 Toto Thimba Jnr. All rights reserved.</p>
+</footer>
+<script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+      }), {threshold:.12});
+      document.querySelectorAll('[data-reveal]').forEach(el => observer.observe(el));
+    } else {
+      document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('visible'));
+    }
+  </script>
+<script>
+(function(){var d=document.getElementById("mentorDrop");if(!d)return;var b=d.querySelector("button");
+function set(o){d.classList.toggle("open",o);b.setAttribute("aria-expanded",o)}
+b.addEventListener("click",function(e){e.stopPropagation();set(!d.classList.contains("open"))});
+document.addEventListener("click",function(e){if(!d.contains(e.target))set(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){set(false);b.focus()}});})();
+</script>
+</body>
+</html>
